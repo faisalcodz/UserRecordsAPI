@@ -12,7 +12,7 @@ This is a simple User Records API made with Flask and MongoDB. It can add, show,
 - PyMongo
 - Postman
 
-## What it can do
+## What it  acctually can do
 
 - Add a user
 - Show all users
